@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Smith",
+    "email": "alice.smith@novelmail.com",
+    "interests": ["music", "travel", "reading", "photography", "yoga"],
+    "friends": [2, 3, 4, 5]
+  },
+  {
+    "id": 2,
+    "name": "Bob Johnson",
+    "email": "bob.johnson@novelmail.com",
+    "interests": ["sports", "cooking", "gardening", "history"],
+    "friends": [1, 6, 7]
+  },
+  {
+    "id": 3,
+    "name": "Carol Lee",
+    "email": "carol.lee@novelmail.com",
+    "interests": ["art", "technology", "reading", "hiking"],
+    "friends": [1, 8]
+  },
+  {
+    "id": 4,
+    "name": "David Kim",
+    "email": "david.kim@novelmail.com",
+    "interests": ["music", "gaming", "travel", "chess"],
+    "friends": [1, 5, 9]
+  },
+  {
+    "id": 5,
+    "name": "Eva Müller",
+    "email": "eva.muller@novelmail.com",
+    "interests": ["yoga", "cooking", "languages", "travel"],
+    "friends": [1, 4, 10]
+  },
+  {
+    "id": 6,
+    "name": "Frank O'Connor",
+    "email": "frank.oconnor@novelmail.com",
+    "interests": ["sports", "history", "technology", "cycling"],
+    "friends": [2, 7, 11]
+  },
+  {
+    "id": 7,
+    "name": "Grace Lin",
+    "email": "grace.lin@novelmail.com",
+    "interests": ["art", "gardening", "reading", "music"],
+    "friends": [2, 6, 12]
+  },
+  {
+    "id": 8,
+    "name": "Hiro Tanaka",
+    "email": "hiro.tanaka@novelmail.com",
+    "interests": ["technology", "gaming", "photography", "travel"],
+    "friends": [3, 13]
+  },
+  {
+    "id": 9,
+    "name": "Isabella Rossi",
+    "email": "isabella.rossi@novelmail.com",
+    "interests": ["chess", "languages", "music", "reading"],
+    "friends": [4, 14]
+  },
+  {
+    "id": 10,
+    "name": "Jasper Dubois",
+    "email": "jasper.dubois@novelmail.com",
+    "interests": ["yoga", "photography", "travel", "cooking"],
+    "friends": [5, 15]
+  },
+  {
+    "id": 11,
+    "name": "Katarina Novak",
+    "email": "katarina.novak@novelmail.com",
+    "interests": ["cycling", "history", "art", "music"],
+    "friends": [6, 16]
+  },
+  {
+    "id": 12,
+    "name": "Liam Murphy",
+    "email": "liam.murphy@novelmail.com",
+    "interests": ["gardening", "reading", "sports", "technology"],
+    "friends": [7, 17]
+  },
+  {
+    "id": 13,
+    "name": "Maya Patel",
+    "email": "maya.patel@novelmail.com",
+    "interests": ["photography", "hiking", "music", "languages"],
+    "friends": [8, 18]
+  },
+  {
+    "id": 14,
+    "name": "Noah Fischer",
+    "email": "noah.fischer@novelmail.com",
+    "interests": ["chess", "technology", "reading", "travel"],
+    "friends": [9, 19]
+  },
+  {
+    "id": 15,
+    "name": "Olivia Wang",
+    "email": "olivia.wang@novelmail.com",
+    "interests": ["yoga", "cooking", "art", "music"],
+    "friends": [10, 20]
+  },
+  {
+    "id": 16,
+    "name": "Pavel Ivanov",
+    "email": "pavel.ivanov@novelmail.com",
+    "interests": ["cycling", "history", "languages", "reading"],
+    "friends": [11]
+  },
+  {
+    "id": 17,
+    "name": "Quinn Brown",
+    "email": "quinn.brown@novelmail.com",
+    "interests": ["gardening", "sports", "technology", "music"],
+    "friends": [12]
+  },
+  {
+    "id": 18,
+    "name": "Riya Singh",
+    "email": "riya.singh@novelmail.com",
+    "interests": ["photography", "hiking", "reading", "travel"],
+    "friends": [13]
+  },
+  {
+    "id": 19,
+    "name": "Samuel Green",
+    "email": "samuel.green@novelmail.com",
+    "interests": ["chess", "technology", "music", "sports"],
+    "friends": [14]
+  },
+  {
+    "id": 20,
+    "name": "Tara Ahmed",
+    "email": "tara.ahmed@novelmail.com",
+    "interests": ["yoga", "art", "languages", "travel"],
+    "friends": [15]
+  }
+]
